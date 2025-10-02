@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Arezou Kahnamouei 👋
 
-<!--
-**arezou-kahnamouei/arezou-kahnamouei** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bioinformatician & Biotechnologist · Cancer systems biology · Reproducible analytics
 
-Here are some ideas to get you started:
+🔭 Current focus: PI3K-C2α–ESCRT axis in cytokinesis, CIN & innate immunity  
+🧪 Tooling: R (tidyverse, limma, Seurat, Shiny), Python (NumPy/Pandas, PyQt5, OpenCV), MS-proteomics, RNA-seq  
+🎯 I care about: clean data pipelines, reproducibility (CI/Docker), and translational impact.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured Work
+- 🧬 [pi4ka-midbody-proteomics](#) – Shiny app to explore cytokinesis interactors (volcano/GO/heatmap)
+- 🧫 [proteomics-escrt-pipeline](#) – TMT/LFQ pipeline with QC, enrichment, and reports
+- 🧠 [rnaseq-deseq2-template](#) – Galaxy/Salmon → tximport/DESeq2 template (end-to-end)
+- 🎥 [lif-to-timelapse-app](#) – PyQt5 ROI tracker exporting RGB time-lapse videos
+- 📊 [qPCR-ddCt-notebook](#) – Template notebooks and graphs for ddCt analysis
+- 📚 [papers-notes-quarto](#) – My structured notes and tutorials in bioinformatics
+
+📄 [CV](#) · ✉️ arezoukahnamouei@gmail.com · 🔗 [LinkedIn](https://linkedin.com/in/arezoukahnamouei)
